@@ -19,3 +19,10 @@ Docker Ganache-cli has no Block explorer, but it allows you to keep a persisten 
 Geth is the go-ethereum client. If you want to use geth (go-ethereum client), install it then start the geth server with rpc. On a Mac this looks like this (be aware that the "*" allows connections from any host):
 
  geth --testnet  --rpc --rpccorsdomain="*"
+
+Dev# elopment environment with Truffle
+If you want to experiment with developing your own smart contract, it is recommended to use Truffle.
+
+Check out the currently provided Login Smart Contract by cloning/forking it. The repository contains a very basic App which helps you understand the registration contract from ethereum_user_connector module.
+
+You can now import SmartContracts from Truffle directly into Drupal configuration.
